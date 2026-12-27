@@ -1,0 +1,115 @@
+.navbar{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo{
+    color: white;
+    
+}
+.navlinks{
+    display: flex;
+    
+    gap: 20px;
+}
+.links{
+    color: white;
+    text-decoration: none;
+}
+.heading{
+    text-align: center;
+    width: 100%;
+    background-color: lightcoral;
+    justify-content: center;
+    margin-top: 0;
+    
+}
+.box{
+    background-color:  purple;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px auto;
+    padding: 10px 20px;
+    text-align: center;
+    width: max-content;
+    display: block;
+}
+.content{
+    display: grid;
+    box-sizing: border-box;
+    background-color: white;
+    justify-items: stretch;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px;
+}
+.inner{
+    box-shadow: 0 5px 5px;
+    height: 200px;
+    width: auto;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 15px;
+    
+
+}
+.image img{
+    width: 100px;
+    height:100px ;
+    object-fit: cover;
+}
+h1{
+    text-align: center;
+    color: darkblue;
+
+}
+p{
+    text-align: center;
+    color: grey;
+}
+h2{
+    text-align: center;
+    grid-column: 1/-1;
+    
+}
+h3{
+    text-align: center;
+}
+.form{
+    background-color: lightcoral;
+    text-align: center;
+    margin-bottom: 0;
+    display: flow-root;
+}
+center{
+    background-color: blue;
+    color: white;
+    margin: 0;
+}
+.navbar, .heading, .form, center{
+    margin: 0;
+}
+h1, h2, h3, p{
+    margin-top: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.form + .box{
+    margin: 15px auto;
+}
+.register{
+     background-color:  purple;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px auto;
+    padding: 10px 20px;
+    text-align: center;
+    width: max-content;
+    display: block;
+}
